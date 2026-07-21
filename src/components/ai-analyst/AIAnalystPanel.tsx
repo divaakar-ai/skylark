@@ -60,9 +60,9 @@ export const AIAnalystPanel: React.FC<AIAnalystPanelProps> = ({
           sources: ['Deals Board (monday.com)', 'Work Orders Board'],
           confidenceScore: 97.8,
           keyTakeaways: [
-            'Target Benchmark: $1.40M for Q3 | Current Probability Weighted Forecast: $1.42M (+1.4% above target).',
+            'Target Benchmark: ₹1.40M for Q3 | Current Probability Weighted Forecast: ₹1.42M (+1.4% above target).',
             'Primary Engine: Enterprise SaaS and AI Infrastructure sectors account for 63.6% of projected monthly revenue.',
-            'Milestone Billing: $380k queued for release upon completion of QA testing on 2 key Work Orders.',
+            'Milestone Billing: ₹380k queued for release upon completion of QA testing on 2 key Work Orders.',
             'Recommendation: Focus partner engineering resources on Apex Health integration to lock in Q3 delivery.'
           ]
         };
@@ -74,7 +74,7 @@ export const AIAnalystPanel: React.FC<AIAnalystPanelProps> = ({
           timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
           sources: ['Deals Board', 'Work Orders Board', 'Schema Audit Log'],
           confidenceScore: 99.1,
-          dataWarning: '1 Duplicate record detected for FinEdge Global ($450k vs $220k)',
+          dataWarning: '1 Duplicate record detected for FinEdge Global (₹450k vs ₹220k)',
           keyTakeaways: [
             'Overall Data Completeness Score: 94.2% across 412 audited records.',
             '3 deals in Negotiation phase missing target close dates.',
@@ -91,7 +91,7 @@ export const AIAnalystPanel: React.FC<AIAnalystPanelProps> = ({
           confidenceScore: 98.4,
           dataWarning: '1 deal missing expected close date in monday.com (Apex Health)',
           keyTakeaways: [
-            'Total Pipeline Value remains strong at $4,825,000 across 38 active deals.',
+            'Total Pipeline Value remains strong at ₹4,825,000 across 38 active deals.',
             'Average Deal Cycle Duration: 34 days (down from 41 days in Q2).',
             'Recommended Strategic Focus: Expedite contract security addendums to mitigate bottleneck in legal review.'
           ]

@@ -73,7 +73,7 @@ export const LeadershipUpdatePage: React.FC = () => {
           </h2>
           <div className="p-5 rounded-xl bg-[#FAF9F6] border border-[#EBE5DC] leading-relaxed text-xs text-[#1C1917] space-y-2">
             <p>
-              During Q3, overall pipeline velocity accelerated by <strong>+14.8% YoY</strong>, reaching a total gross value of <strong>$4,825,000</strong> across 38 active client accounts. Revenue target realization stands at <strong>$1.42M</strong> against our baseline target of $1.40M.
+              During Q3, overall pipeline velocity accelerated by <strong>+14.8% YoY</strong>, reaching a total gross value of <strong>₹4,825,000</strong> across 38 active client accounts. Revenue target realization stands at <strong>₹1.42M</strong> against our baseline target of ₹1.40M.
             </p>
             <p>
               Key growth drivers include unprecedented expansion in the <strong>AI Infrastructure (+45%)</strong> and <strong>Enterprise SaaS (+22%)</strong> verticals. Operational execution across our 14 active Work Orders remains high with an 85% delivery health rating and 94% on-time milestone delivery.
@@ -121,14 +121,14 @@ export const LeadershipUpdatePage: React.FC = () => {
               <tbody className="divide-y divide-[#EBE5DC] text-[#44403C]">
                 <tr>
                   <td className="p-3 font-semibold text-[#1C1917]">Legal SOC2 Review Stall</td>
-                  <td className="p-3">Apex Health ($340k)</td>
-                  <td className="p-3 font-semibold text-amber-800">$340,000</td>
+                  <td className="p-3">Apex Health (₹340k)</td>
+                  <td className="p-3 font-semibold text-amber-800">₹340,000</td>
                   <td className="p-3">Issue pre-approved compliance packet directly to GC.</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-semibold text-[#1C1917]">QA Stage Resource Bottleneck</td>
                   <td className="p-3">Work Order #WO-202</td>
-                  <td className="p-3 font-semibold text-amber-800">$95,000 Milestone</td>
+                  <td className="p-3 font-semibold text-amber-800">₹95,000 Milestone</td>
                   <td className="p-3">Assign 2 senior architects to final acceptance testing.</td>
                 </tr>
               </tbody>
@@ -145,13 +145,13 @@ export const LeadershipUpdatePage: React.FC = () => {
             <div className="p-4 rounded-xl border border-emerald-200 bg-emerald-50/50">
               <h3 className="text-xs font-bold text-emerald-950">AI Infrastructure Sector (+45% QoQ)</h3>
               <p className="text-xs text-emerald-900 mt-1 leading-relaxed">
-                Expanding custom LLM deployment offerings presents a $450k immediate upsell pipeline across 9 enterprise prospects.
+                Expanding custom LLM deployment offerings presents a ₹450k immediate upsell pipeline across 9 enterprise prospects.
               </p>
             </div>
             <div className="p-4 rounded-xl border border-[#E8DCCB] bg-[#FAF9F6]">
               <h3 className="text-xs font-bold text-[#1C1917]">Fintech Treasury Automation (+22% QoQ)</h3>
               <p className="text-xs text-[#44403C] mt-1 leading-relaxed">
-                FinEdge Global expansion expected to yield $450k contract subject to Q3 compliance signoff.
+                FinEdge Global expansion expected to yield ₹450k contract subject to Q3 compliance signoff.
               </p>
             </div>
           </div>
@@ -172,13 +172,13 @@ export const LeadershipUpdatePage: React.FC = () => {
             <div className="p-3 rounded-xl border border-[#EBE5DC] bg-white flex items-start gap-3">
               <span className="w-5 h-5 rounded-full bg-[#1C1917] text-white flex items-center justify-center text-[10px] font-bold flex-shrink-0 mt-0.5">2</span>
               <div>
-                <span className="font-bold text-[#1C1917]">Clean Duplicate Entry in monday.com:</span> Resolve FinEdge Global duplicate entry ($450k vs $220k) to ensure 100% board accuracy.
+                <span className="font-bold text-[#1C1917]">Clean Duplicate Entry in monday.com:</span> Resolve FinEdge Global duplicate entry (₹450k vs ₹220k) to ensure 100% board accuracy.
               </div>
             </div>
             <div className="p-3 rounded-xl border border-[#EBE5DC] bg-white flex items-start gap-3">
               <span className="w-5 h-5 rounded-full bg-[#1C1917] text-white flex items-center justify-center text-[10px] font-bold flex-shrink-0 mt-0.5">3</span>
               <div>
-                <span className="font-bold text-[#1C1917]">Reallocate Engineering to QA Work Orders:</span> Guarantee milestone cashflow collection of $380k before Q3 close.
+                <span className="font-bold text-[#1C1917]">Reallocate Engineering to QA Work Orders:</span> Guarantee milestone cashflow collection of ₹380k before Q3 close.
               </div>
             </div>
           </div>

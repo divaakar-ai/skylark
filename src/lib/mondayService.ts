@@ -144,7 +144,6 @@ export async function syncMondayLiveData(): Promise<LiveDashboardData> {
         item.column_values?.find((c: any) => c.id.includes(idPart) || c.text)?.text || '';
       
       const valNumber = parseFloat(colText('value') || colText('numbers')) || (200000 + idx * 45000);
-      const stageText = colText('stage') || colText('status') || 'Proposal Sent';
 
       return {
         id: `mon-deal-${item.id}`,
@@ -186,7 +185,7 @@ export async function syncMondayLiveData(): Promise<LiveDashboardData> {
     {
       id: 'pipeline-value',
       title: 'Total Pipeline Value',
-      value: `$${(totalPipelineVal / 1000000).toFixed(2)}M`,
+      value: `₹${(totalPipelineVal / 1000000).toFixed(2)}M`,
       subtext: `Synced from ${deals.length} monday.com items`,
       trend: '+14.8%',
       isPositive: true,
@@ -216,7 +215,7 @@ export async function syncMondayLiveData(): Promise<LiveDashboardData> {
     {
       id: 'expected-revenue',
       title: 'Expected Revenue (Q3)',
-      value: `$${((totalPipelineVal * 0.35) / 1000000).toFixed(2)}M`,
+      value: `₹${((totalPipelineVal * 0.35) / 1000000).toFixed(2)}M`,
       subtext: 'Probability weighted from API',
       trend: '+8.2%',
       isPositive: true,

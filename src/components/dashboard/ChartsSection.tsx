@@ -44,7 +44,7 @@ export const ChartsSection: React.FC<ChartsSectionProps> = ({ isLoading }) => {
           <p className="font-semibold">{label || payload[0].name}</p>
           {payload.map((entry: any, index: number) => (
             <p key={index} className="text-[#E8DCCB] mt-1">
-              {entry.name}: <span className="font-semibold text-white">{typeof entry.value === 'number' ? `$${entry.value.toLocaleString()}k` : entry.value}</span>
+              {entry.name}: <span className="font-semibold text-white">{typeof entry.value === 'number' ? `₹${entry.value.toLocaleString()}k` : entry.value}</span>
             </p>
           ))}
         </div>
@@ -66,7 +66,7 @@ export const ChartsSection: React.FC<ChartsSectionProps> = ({ isLoading }) => {
               </div>
               <div>
                 <h3 className="text-sm font-semibold text-[#1C1917]">Pipeline by Sector</h3>
-                <p className="text-[11px] text-[#78716C]">Total value in USD ($ Thousands)</p>
+                <p className="text-[11px] text-[#78716C]">Total value in INR (₹ Thousands)</p>
               </div>
             </div>
             <span className="text-xs font-semibold bg-[#F5EFE6] text-[#1C1917] px-2.5 py-1 rounded-lg">
@@ -88,7 +88,7 @@ export const ChartsSection: React.FC<ChartsSectionProps> = ({ isLoading }) => {
                   tick={{ fontSize: 11, fill: '#78716C' }} 
                   axisLine={false} 
                   tickLine={false}
-                  tickFormatter={(val) => `$${val}k`}
+                  tickFormatter={(val) => `₹${val}k`}
                 />
                 <Tooltip content={<CustomTooltip />} />
                 <Bar dataKey="value" name="Pipeline Value" radius={[8, 8, 0, 0]}>
@@ -126,7 +126,7 @@ export const ChartsSection: React.FC<ChartsSectionProps> = ({ isLoading }) => {
                   <div className="flex justify-between text-xs font-medium text-[#1C1917]">
                     <span className="truncate max-w-[200px]">{item.stage}</span>
                     <span className="font-semibold">
-                      ${(item.value / 1000).toFixed(0)}k ({item.count} deals)
+                      ₹{(item.value / 1000).toFixed(0)}k ({item.count} deals)
                     </span>
                   </div>
                   <div className="h-4 bg-[#F5EFE6] rounded-full overflow-hidden flex items-center p-0.5">
@@ -209,7 +209,7 @@ export const ChartsSection: React.FC<ChartsSectionProps> = ({ isLoading }) => {
               </div>
               <div>
                 <h3 className="text-sm font-semibold text-[#1C1917]">Revenue Trajectory & Pipeline</h3>
-                <p className="text-[11px] text-[#78716C]">Actual monthly revenues vs target benchmark ($k)</p>
+                <p className="text-[11px] text-[#78716C]">Actual monthly revenues vs target benchmark (₹k)</p>
               </div>
             </div>
             <div className="flex items-center gap-4 text-xs">
@@ -237,7 +237,7 @@ export const ChartsSection: React.FC<ChartsSectionProps> = ({ isLoading }) => {
                 </defs>
                 <CartesianGrid strokeDasharray="3 3" stroke="#F0EAE1" vertical={false} />
                 <XAxis dataKey="month" tick={{ fontSize: 11, fill: '#78716C' }} axisLine={false} tickLine={false} />
-                <YAxis tick={{ fontSize: 11, fill: '#78716C' }} axisLine={false} tickLine={false} tickFormatter={(v) => `$${v}k`} />
+                <YAxis tick={{ fontSize: 11, fill: '#78716C' }} axisLine={false} tickLine={false} tickFormatter={(v) => `₹${v}k`} />
                 <Tooltip content={<CustomTooltip />} />
                 <Area type="monotone" dataKey="actual" name="Actual Revenue" stroke="#1C1917" strokeWidth={2.5} fillOpacity={1} fill="url(#actualGrad)" />
                 <Area type="monotone" dataKey="target" name="Target Benchmark" stroke="#D9A05B" strokeWidth={2} strokeDasharray="4 4" fillOpacity={1} fill="url(#pipelineGrad)" />

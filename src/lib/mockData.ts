@@ -11,7 +11,7 @@ export interface KPICardData {
 
 export interface SectorData {
   sector: string;
-  value: number; // in USD thousands
+  value: number; // in INR thousands
   dealsCount: number;
   growth: string;
   color: string;
@@ -100,8 +100,8 @@ export const MOCK_KPIN_METRICS: KPICardData[] = [
   {
     id: 'pipeline-value',
     title: 'Total Pipeline Value',
-    value: '$4,825,000',
-    subtext: 'vs $4.2M last month',
+    value: '₹4,825,000',
+    subtext: 'vs ₹4.2M last month',
     trend: '+14.8%',
     isPositive: true,
     sparkline: [3.8, 4.0, 4.1, 4.3, 4.5, 4.6, 4.825],
@@ -130,7 +130,7 @@ export const MOCK_KPIN_METRICS: KPICardData[] = [
   {
     id: 'expected-revenue',
     title: 'Expected Revenue (Q3)',
-    value: '$1,420,000',
+    value: '₹1,420,000',
     subtext: 'Weighted probability adjusted',
     trend: '+8.2%',
     isPositive: true,
@@ -179,23 +179,23 @@ export const MOCK_EXECUTIVE_INSIGHTS: ExecutiveInsightItem[] = [
     id: 'insight-1',
     type: 'opportunity',
     title: 'AI Infrastructure sector showing +45% QoQ acceleration',
-    description: 'Enterprise demand for specialized AI workflows has expanded total addressable pipeline by $450k. Closing rates in this cohort are 14% higher than historical SaaS baselines.',
-    impact: '+$450K Potential',
+    description: 'Enterprise demand for specialized AI workflows has expanded total addressable pipeline by ₹450k. Closing rates in this cohort are 14% higher than historical SaaS baselines.',
+    impact: '+₹450K Potential',
     sectorBadge: 'AI Infra'
   },
   {
     id: 'insight-2',
     type: 'risk',
     title: '2 Enterprise Deals delayed in Legal Security Review',
-    description: 'Apex Health ($340k) and Vortex Systems ($210k) have exceeded typical 14-day negotiation window due to custom SOC2 Type II compliance addendums.',
-    impact: '$550K At Risk',
+    description: 'Apex Health (₹340k) and Vortex Systems (₹210k) have exceeded typical 14-day negotiation window due to custom SOC2 Type II compliance addendums.',
+    impact: '₹550K At Risk',
     sectorBadge: 'Healthtech'
   },
   {
     id: 'insight-3',
     type: 'recommendation',
     title: 'Shift engineering capacity to high-value QA Work Orders',
-    description: 'Deploying senior architects to the 4 QA stage work orders will unblock $380k in milestone billing planned for late July.',
+    description: 'Deploying senior architects to the 4 QA stage work orders will unblock ₹380k in milestone billing planned for late July.',
     impact: 'Milestone Cashflow',
     sectorBadge: 'Work Orders'
   }
@@ -217,9 +217,9 @@ export const MOCK_INITIAL_AI_MESSAGES: AIMessage[] = [
     confidenceScore: 98.4,
     dataWarning: '1 deal missing expected close date in monday.com (Apex Health)',
     keyTakeaways: [
-      'Net Weighted Pipeline for Q3 stands at $1,420,000 across 38 active deals.',
-      'Highest Risk Deal: Apex Health ($340,000) – bottlenecked in legal review for 18 days.',
-      'Secondary Risk Deal: CloudMatrix ($180,000) – waiting on key executive sponsor sign-off.',
+      'Net Weighted Pipeline for Q3 stands at ₹1,420,000 across 38 active deals.',
+      'Highest Risk Deal: Apex Health (₹340,000) – bottlenecked in legal review for 18 days.',
+      'Secondary Risk Deal: CloudMatrix (₹180,000) – waiting on key executive sponsor sign-off.',
       'Recommended Action: Expedite standard SOC2 compliance package to Apex Legal counsel.'
     ]
   }
@@ -370,7 +370,7 @@ export const MOCK_DATA_HYGIENE_ISSUES: DataQualityIssue[] = [
     field: 'Client Domain (FinEdge)',
     affectedCount: 1,
     severity: 'high',
-    description: 'Duplicate deal item detected for FinEdge Global ($450k and $220k entry).',
+    description: 'Duplicate deal item detected for FinEdge Global (₹450k and ₹220k entry).',
     autoFixable: true
   },
   {

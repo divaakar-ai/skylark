@@ -103,7 +103,7 @@ export const DealsView: React.FC = () => {
                   </span>
                 </td>
                 <td className="p-4 font-bold text-[#1C1917] text-sm">
-                  ${deal.value.toLocaleString()}
+                  ₹{deal.value.toLocaleString()}
                 </td>
                 <td className="p-4">
                   <span className={`px-2.5 py-1 rounded-md text-[11px] font-semibold border inline-block ${getStageBadgeStyle(deal.stage)}`}>

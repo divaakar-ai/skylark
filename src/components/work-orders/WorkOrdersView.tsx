@@ -86,7 +86,7 @@ export const WorkOrdersView: React.FC = () => {
               </div>
 
               <div className="text-right">
-                <span className="font-bold text-[#1C1917] block">${wo.budget.toLocaleString()}</span>
+                <span className="font-bold text-[#1C1917] block">₹{wo.budget.toLocaleString()}</span>
                 <span className="text-[10px] text-[#78716C] block">Due {wo.dueDate}</span>
               </div>
             </div>
